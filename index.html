@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Shop</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #1c3a32;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px;
+        }
+
+        nav .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: #1c3a32;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .kız {
+            position: relative;
+        }
+
+        .kız img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .kız-içerik {
+            position: absolute;
+            top: 50%;
+            left: 7%;
+            transform: translateY(-50%);
+            color: white;
+            max-width: 420px;
+        }
+
+        .kız-içerik h1 {
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .kız-içerik p {
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 6px;
+            border: 2px solid white;
+            background: transparent;
+            color: white;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        .orta-kısım {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .orta-kısım h2 {
+            font-size: 32px;
+        }
+
+        .orta-kısım p {
+            max-width: 650px;
+            margin: 10px auto;
+            color: #4a5f58;
+        }
+
+        .ürünler {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 20px;
+        }
+
+        .urun {
+            width: 280px;
+            text-align: center;
+        }
+
+        .urun img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .urun h3 {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .urun p {
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .footer  {
+            margin-top: 80px;
+            background: #eef3ef;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: space-around;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Beauty</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contacts</a></li>
+        </ul>
+    </nav>
+
+    <div class="kız">
+        <img src="Resimler/kız.jpeg" alt="Hero Image">
+        <div class="kız-içerik">
+            <h1>To me, beauty is natural beauty</h1>
+            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            <button class="btn">Shop Now</button>
+            <button class="btn">Testimonials</button>
+        </div>
+    </div>
+
+    <div class="orta-kısım">
+        <h2>New & improved</h2>
+        <p>Diam quis enim lobortis scelerisque fermentum dui faucibus in ornare quam viverra.</p>
+    </div>
+
+    <div class="ürünler">
+        <div class="urun">
+            <img src="Resimler/yesilsise.jpeg" alt="Moisturizer">
+            <h3>Moisturizer</h3>
+            <p>€10,00</p>
+        </div>
+
+        <div class="urun">
+            <img src="Resimler/kucuksise.jpeg" alt="Recharge Cream">
+            <h3>Recharge Cream</h3>
+            <p>€10,00</p>
+        </div>
+
+        <div class="urun">
+            <img src="Resimler/t-sise.jpeg" alt="Body Cream">
+            <h3>Body Cream</h3>
+            <p>€10,00</p>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div>Made with care</div>
+        <div>Pay your way</div>
+        <div>Free delivery</div>
+    </div>
+
+</body>
+</html>
